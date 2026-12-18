@@ -2,6 +2,8 @@
 
 **NEXORA** is a responsive project and task management demo for a small team. It is a self-initiated portfolio project built with React, TypeScript, and Vite.
 
+**[Open the live demo](https://slymss.github.io/NEXORA/)**
+
 ![NEXORA dashboard on desktop](screenshots/overview-desktop.png)
 
 ## English
@@ -37,7 +39,7 @@ npm run preview
 
 ### GitHub Pages
 
-The repository includes a workflow at `.github/workflows/deploy.yml`. In the repository settings, choose **Pages → Build and deployment → Source: GitHub Actions**. Each push to `main` then tests, builds, and deploys `dist/`. Vite uses a relative asset base so the site works under a repository path.
+This repository publishes automatically through `.github/workflows/deploy.yml`: each push to `main` tests, builds, and deploys `dist/`. To use the workflow in a fork, choose **Pages → Build and deployment → Source: GitHub Actions** in that repository's settings. Vite uses a relative asset base so the site works under a repository path.
 
 ### Scope
 
@@ -55,6 +57,8 @@ This is a browser-only demo. It has no accounts, server, or real-time team sync.
 ## Русская версия
 
 **NEXORA** — адаптивное демонстрационное приложение для управления проектами и задачами небольшой команды. Это самостоятельный проект для портфолио, созданный на React, TypeScript и Vite.
+
+**[Открыть демо](https://slymss.github.io/NEXORA/)**
 
 ### Возможности
 
@@ -87,7 +91,7 @@ npm run preview
 
 ### GitHub Pages
 
-В репозитории есть workflow `.github/workflows/deploy.yml`. В настройках репозитория выберите **Pages → Build and deployment → Source: GitHub Actions**. После этого каждое обновление ветки `main` запускает тесты, сборку и публикацию содержимого `dist/`.
+Этот репозиторий публикуется автоматически через `.github/workflows/deploy.yml`: каждое обновление ветки `main` запускает тесты, сборку и публикацию содержимого `dist/`. Для собственной копии репозитория включите **Pages → Build and deployment → Source: GitHub Actions** в её настройках.
 
 ### Ограничения
 
